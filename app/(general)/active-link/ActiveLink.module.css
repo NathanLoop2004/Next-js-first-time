@@ -1,0 +1,9 @@
+@reference "../../globals.css";
+
+.Link {
+  @apply mr-2 transition-all hover:text-blue-400 hover:underline text-white;
+}
+
+.active-link {
+  @apply text-blue-400;
+}
